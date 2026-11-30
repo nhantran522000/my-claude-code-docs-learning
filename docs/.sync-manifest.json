@@ -1,16 +1,21 @@
 {
-  "syncedAt": "2026-11-23T04:05:35.795Z",
+  "syncedAt": "2026-11-30T04:33:22.123Z",
   "lang": "en",
   "entries": {
-    "https://code.claude.com/docs/en/accessibility": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "4a617a2206f1b87f",
-      "file": "accessibility.md"
+    "https://code.claude.com/docs/en/agent-sdk/agent-loop": {
+      "lastmod": "2026-11-19T23:07:29.004Z",
+      "hash": "55a463c38057a4f2",
+      "file": "agent-sdk/agent-loop.md"
     },
-    "https://code.claude.com/docs/en/advisor": {
-      "lastmod": "2026-11-14T15:44:14.456Z",
-      "hash": "37dad77df876763c",
-      "file": "advisor.md"
+    "https://code.claude.com/docs/en/agent-sdk/cost-tracking": {
+      "lastmod": "2026-11-16T21:51:22.787Z",
+      "hash": "33162fd50e80cef6",
+      "file": "agent-sdk/cost-tracking.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/custom-tools": {
+      "lastmod": "2026-11-19T22:41:02.988Z",
+      "hash": "b07693fa054e2dfa",
+      "file": "agent-sdk/custom-tools.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/examples": {
       "lastmod": "2026-10-21T00:18:43.036Z",
@@ -22,245 +27,275 @@
       "hash": "004c69ad606b2e96",
       "file": "agent-sdk/file-checkpointing.md"
     },
-    "https://code.claude.com/docs/en/admin-setup": {
-      "lastmod": "2026-11-20T23:33:39.604Z",
-      "hash": "39595e60c97fdee3",
-      "file": "admin-setup.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/configuration": {
-      "lastmod": "2026-11-19T23:07:29.004Z",
-      "hash": "e8eaeff8e41acc72",
-      "file": "agent-sdk/configuration.md"
+    "https://code.claude.com/docs/en/accessibility": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "84d0c0758a8cee72",
+      "file": "accessibility.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/migration-guide": {
       "lastmod": "2026-11-12T22:56:55.476Z",
       "hash": "68ba58d76121042c",
       "file": "agent-sdk/migration-guide.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/hosting": {
-      "lastmod": "2026-11-19T23:04:53.154Z",
-      "hash": "4a2e1e5cdc750b9c",
-      "file": "agent-sdk/hosting.md"
+    "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts": {
+      "lastmod": "2026-11-16T21:01:03.520Z",
+      "hash": "34d99ce0a9340cdc",
+      "file": "agent-sdk/modifying-system-prompts.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/configuration": {
+      "lastmod": "2026-11-25T00:19:11.921Z",
+      "hash": "0a751ffef2d3b5ee",
+      "file": "agent-sdk/configuration.md"
+    },
+    "https://code.claude.com/docs/en/advisor": {
+      "lastmod": "2026-11-28T19:08:46.251Z",
+      "hash": "3dabbf3a2f501bd6",
+      "file": "advisor.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/claude-code-features": {
-      "lastmod": "2026-11-19T23:07:29.004Z",
-      "hash": "8a7292acc99a8ea9",
+      "lastmod": "2026-11-28T19:21:13.452Z",
+      "hash": "2f5d81d0cabbd23c",
       "file": "agent-sdk/claude-code-features.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/cost-tracking": {
-      "lastmod": "2026-11-16T21:51:22.787Z",
-      "hash": "33162fd50e80cef6",
-      "file": "agent-sdk/cost-tracking.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/observability": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "01e682cd9021a18d",
-      "file": "agent-sdk/observability.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/overview": {
       "lastmod": "2026-11-12T22:56:55.476Z",
       "hash": "6bf994e5897cbf22",
       "file": "agent-sdk/overview.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/custom-tools": {
-      "lastmod": "2026-11-19T22:41:02.988Z",
-      "hash": "b07693fa054e2dfa",
-      "file": "agent-sdk/custom-tools.md"
+    "https://code.claude.com/docs/en/agent-sdk/permissions": {
+      "lastmod": "2026-11-19T23:04:53.154Z",
+      "hash": "71a1150baab20a93",
+      "file": "agent-sdk/permissions.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/plugins": {
       "lastmod": "2026-11-06T00:24:12.412Z",
       "hash": "337f70944e0f4f32",
       "file": "agent-sdk/plugins.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/agent-loop": {
-      "lastmod": "2026-11-19T23:07:29.004Z",
-      "hash": "55a463c38057a4f2",
-      "file": "agent-sdk/agent-loop.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/mcp": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "1629cc715809c1e3",
-      "file": "agent-sdk/mcp.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/sessions": {
-      "lastmod": "2026-11-13T05:47:48.975Z",
-      "hash": "456f033eff0db40b",
-      "file": "agent-sdk/sessions.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/session-storage": {
-      "lastmod": "2026-11-12T19:07:53.732Z",
-      "hash": "32dffd9a6c9b1e44",
-      "file": "agent-sdk/session-storage.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/hooks": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "a2e74a8cd570f1bd",
-      "file": "agent-sdk/hooks.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts": {
-      "lastmod": "2026-11-16T21:01:03.520Z",
-      "hash": "34d99ce0a9340cdc",
-      "file": "agent-sdk/modifying-system-prompts.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/structured-outputs": {
-      "lastmod": "2026-11-13T05:47:48.975Z",
-      "hash": "e9e1254217642a03",
-      "file": "agent-sdk/structured-outputs.md"
-    },
     "https://code.claude.com/docs/en/agent-sdk/quickstart": {
       "lastmod": "2026-11-16T21:51:22.787Z",
       "hash": "21749cf4c7bf9837",
       "file": "agent-sdk/quickstart.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/streaming-vs-single-mode": {
-      "lastmod": "2026-11-16T21:51:22.787Z",
-      "hash": "73778bdf1d0dd00f",
-      "file": "agent-sdk/streaming-vs-single-mode.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/tool-search": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "53192262923b7b10",
-      "file": "agent-sdk/tool-search.md"
-    },
-    "https://code.claude.com/docs/en/agent-sdk/skills": {
-      "lastmod": "2026-11-19T23:07:29.004Z",
-      "hash": "2f354b9ef0092b59",
-      "file": "agent-sdk/skills.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/secure-deployment": {
       "lastmod": "2026-11-16T20:47:11.810Z",
       "hash": "1d1ad468499aa0fe",
       "file": "agent-sdk/secure-deployment.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/permissions": {
-      "lastmod": "2026-11-19T23:04:53.154Z",
-      "hash": "71a1150baab20a93",
-      "file": "agent-sdk/permissions.md"
+    "https://code.claude.com/docs/en/admin-setup": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "7edfa2c3218f3742",
+      "file": "admin-setup.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview": {
-      "lastmod": "2026-09-15T21:21:29.917Z",
-      "hash": "e9db92c5509efc99",
-      "file": "agent-sdk/typescript-v2-preview.md"
+    "https://code.claude.com/docs/en/agent-sdk/sessions": {
+      "lastmod": "2026-11-13T05:47:48.975Z",
+      "hash": "456f033eff0db40b",
+      "file": "agent-sdk/sessions.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/skills": {
+      "lastmod": "2026-11-19T23:07:29.004Z",
+      "hash": "2f354b9ef0092b59",
+      "file": "agent-sdk/skills.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/hosting": {
+      "lastmod": "2026-11-28T19:04:46.283Z",
+      "hash": "5e298625f8918366",
+      "file": "agent-sdk/hosting.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/streaming-output": {
       "lastmod": "2026-11-16T21:51:22.787Z",
       "hash": "355c4b90fa6b286d",
       "file": "agent-sdk/streaming-output.md"
     },
-    "https://code.claude.com/docs/en/agent-sdk/python": {
-      "lastmod": "2026-11-21T17:00:18.688Z",
-      "hash": "bf6e154f31f555fe",
-      "file": "agent-sdk/python.md"
+    "https://code.claude.com/docs/en/agent-sdk/streaming-vs-single-mode": {
+      "lastmod": "2026-11-16T21:51:22.787Z",
+      "hash": "73778bdf1d0dd00f",
+      "file": "agent-sdk/streaming-vs-single-mode.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/structured-outputs": {
+      "lastmod": "2026-11-13T05:47:48.975Z",
+      "hash": "e9e1254217642a03",
+      "file": "agent-sdk/structured-outputs.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/subagents": {
       "lastmod": "2026-11-19T23:07:29.004Z",
       "hash": "39e8862dc192aa0a",
       "file": "agent-sdk/subagents.md"
     },
-    "https://code.claude.com/docs/en/agents": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "de72ed10bf4598b4",
-      "file": "agents.md"
-    },
     "https://code.claude.com/docs/en/agent-sdk/todo-tracking": {
       "lastmod": "2026-11-16T21:51:22.787Z",
       "hash": "b4f595ba02232c17",
       "file": "agent-sdk/todo-tracking.md"
     },
-    "https://code.claude.com/docs/en/analytics": {
-      "lastmod": "2026-11-16T22:17:59.682Z",
-      "hash": "7ce19a64912b5aae",
-      "file": "analytics.md"
+    "https://code.claude.com/docs/en/agent-sdk/tool-search": {
+      "lastmod": "2026-11-12T22:56:55.476Z",
+      "hash": "53192262923b7b10",
+      "file": "agent-sdk/tool-search.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/hooks": {
+      "lastmod": "2026-11-28T18:41:09.016Z",
+      "hash": "3bb9e043eee8ceab",
+      "file": "agent-sdk/hooks.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/typescript-v2-preview": {
+      "lastmod": "2026-09-15T21:21:29.917Z",
+      "hash": "e9db92c5509efc99",
+      "file": "agent-sdk/typescript-v2-preview.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/mcp": {
+      "lastmod": "2026-11-28T18:28:42.858Z",
+      "hash": "458574239098f76c",
+      "file": "agent-sdk/mcp.md"
+    },
+    "https://code.claude.com/docs/en/agent-sdk/observability": {
+      "lastmod": "2026-11-25T00:26:16.340Z",
+      "hash": "dce6e11b0875415e",
+      "file": "agent-sdk/observability.md"
+    },
+    "https://code.claude.com/docs/en/agents": {
+      "lastmod": "2026-11-12T22:56:55.476Z",
+      "hash": "de72ed10bf4598b4",
+      "file": "agents.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/troubleshooting": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "a0a0d2c7b21bebc0",
+      "lastmod": "2026-11-29T00:02:21.329Z",
+      "hash": "87387d45f4670909",
       "file": "agent-sdk/troubleshooting.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/user-input": {
-      "lastmod": "2026-11-19T23:04:53.154Z",
-      "hash": "50a580fade961f7d",
+      "lastmod": "2026-11-23T18:49:42.599Z",
+      "hash": "2511caac61389af0",
       "file": "agent-sdk/user-input.md"
     },
-    "https://code.claude.com/docs/en/auto-mode-classifier-billing": {
-      "lastmod": "2026-11-10T17:13:16.832Z",
-      "hash": "f6524e8b6fde0ed2",
-      "file": "auto-mode-classifier-billing.md"
-    },
-    "https://code.claude.com/docs/en/amazon-bedrock": {
-      "lastmod": "2026-11-16T21:01:03.520Z",
-      "hash": "bf97c0351fbb18b8",
-      "file": "amazon-bedrock.md"
-    },
     "https://code.claude.com/docs/en/agent-teams": {
-      "lastmod": "2026-11-21T00:08:33.370Z",
-      "hash": "365cf8cb849c719f",
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "742a5e15697d90b0",
       "file": "agent-teams.md"
     },
-    "https://code.claude.com/docs/en/champion-kit": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "f82f58eda6f38c81",
-      "file": "champion-kit.md"
-    },
-    "https://code.claude.com/docs/en/artifacts": {
-      "lastmod": "2026-11-21T00:10:27.422Z",
-      "hash": "45edb46daf60b5a2",
-      "file": "artifacts.md"
-    },
-    "https://code.claude.com/docs/en/agent-view": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "114c97a11d2caa3b",
-      "file": "agent-view.md"
+    "https://code.claude.com/docs/en/agent-sdk/python": {
+      "lastmod": "2026-11-28T19:04:46.283Z",
+      "hash": "058faca5ef496ca6",
+      "file": "agent-sdk/python.md"
     },
     "https://code.claude.com/docs/en/agent-sdk/typescript": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "9e1deb24d31cb16a",
+      "lastmod": "2026-11-28T19:16:00.852Z",
+      "hash": "5593e358deeff1ed",
       "file": "agent-sdk/typescript.md"
     },
+    "https://code.claude.com/docs/en/amazon-bedrock": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "1665fcdbbe133f46",
+      "file": "amazon-bedrock.md"
+    },
+    "https://code.claude.com/docs/en/analytics": {
+      "lastmod": "2026-11-23T20:39:04.102Z",
+      "hash": "beb656a396774f58",
+      "file": "analytics.md"
+    },
+    "https://code.claude.com/docs/en/approvals": {
+      "lastmod": "2026-11-24T18:27:28.485Z",
+      "hash": "23b412702e3c92ac",
+      "file": "approvals.md"
+    },
+    "https://code.claude.com/docs/en/approvals-github-rules": {
+      "lastmod": "2026-11-23T19:52:09.246Z",
+      "hash": "3d51b4fa174c47b7",
+      "file": "approvals-github-rules.md"
+    },
+    "https://code.claude.com/docs/en/approvals-classifiers": {
+      "lastmod": "2026-11-23T19:52:09.246Z",
+      "hash": "336fd9eabb414168",
+      "file": "approvals-classifiers.md"
+    },
+    "https://code.claude.com/docs/en/agent-view": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "ef1fc6207f6c12ad",
+      "file": "agent-view.md"
+    },
+    "https://code.claude.com/docs/en/approvals-policy": {
+      "lastmod": "2026-11-28T23:57:22.127Z",
+      "hash": "956aefd187e4739a",
+      "file": "approvals-policy.md"
+    },
+    "https://code.claude.com/docs/en/approvals-troubleshooting": {
+      "lastmod": "2026-11-25T02:10:28.999Z",
+      "hash": "9a284a13f3ee2fae",
+      "file": "approvals-troubleshooting.md"
+    },
+    "https://code.claude.com/docs/en/approvals-setup": {
+      "lastmod": "2026-11-25T00:15:33.862Z",
+      "hash": "f56b666a558b50c2",
+      "file": "approvals-setup.md"
+    },
+    "https://code.claude.com/docs/en/approvals-pull-requests": {
+      "lastmod": "2026-11-29T00:05:19.347Z",
+      "hash": "c540d2970cd9f614",
+      "file": "approvals-pull-requests.md"
+    },
+    "https://code.claude.com/docs/en/artifacts": {
+      "lastmod": "2026-11-28T18:21:05.293Z",
+      "hash": "7554f9d0378ae65b",
+      "file": "artifacts.md"
+    },
+    "https://code.claude.com/docs/en/auto-mode-classifier-billing": {
+      "lastmod": "2026-11-29T00:00:45.900Z",
+      "hash": "6dddedb1e4300067",
+      "file": "auto-mode-classifier-billing.md"
+    },
     "https://code.claude.com/docs/en/authentication": {
-      "lastmod": "2026-11-20T23:33:39.604Z",
-      "hash": "4aa31cb81c1cc150",
+      "lastmod": "2026-11-28T18:50:47.544Z",
+      "hash": "2630c4209a96d9db",
       "file": "authentication.md"
     },
-    "https://code.claude.com/docs/en/channels": {
-      "lastmod": "2026-11-19T22:41:42.075Z",
-      "hash": "5869e37fca1da097",
-      "file": "channels.md"
+    "https://code.claude.com/docs/en/champion-kit": {
+      "lastmod": "2026-11-25T02:18:16.802Z",
+      "hash": "8ebc927881e15bc4",
+      "file": "champion-kit.md"
+    },
+    "https://code.claude.com/docs/en/best-practices": {
+      "lastmod": "2026-11-29T00:00:45.900Z",
+      "hash": "75d3f1ba978742e7",
+      "file": "best-practices.md"
     },
     "https://code.claude.com/docs/en/auto-mode-config": {
-      "lastmod": "2026-11-18T22:47:25.112Z",
-      "hash": "d14bc65ba9a36437",
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "49c78ccd2522b1f2",
       "file": "auto-mode-config.md"
     },
     "https://code.claude.com/docs/en/channels-reference": {
-      "lastmod": "2026-11-19T22:41:42.075Z",
-      "hash": "2c6cbe1b96d8ec5a",
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "bc6734e1f4028bb0",
       "file": "channels-reference.md"
+    },
+    "https://code.claude.com/docs/en/channels": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "2b3fba96b91e0004",
+      "file": "channels.md"
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-on-aws": {
       "lastmod": "2026-11-12T22:56:55.476Z",
       "hash": "9e3af8eeb5f39a42",
       "file": "claude-apps-gateway-on-aws.md"
     },
-    "https://code.claude.com/docs/en/checkpointing": {
-      "lastmod": "2026-11-19T19:07:22.733Z",
-      "hash": "3252beadf277a5e9",
-      "file": "checkpointing.md"
-    },
-    "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp": {
-      "lastmod": "2026-11-13T05:47:48.975Z",
-      "hash": "be63ffc783a545b4",
-      "file": "claude-apps-gateway-on-gcp.md"
-    },
-    "https://code.claude.com/docs/en/best-practices": {
-      "lastmod": "2026-11-21T00:08:33.370Z",
-      "hash": "d7649bd1fd766968",
-      "file": "best-practices.md"
+    "https://code.claude.com/docs/en/agent-sdk/session-storage": {
+      "lastmod": "2026-11-29T00:02:37.411Z",
+      "hash": "8b31b0ba594a87f8",
+      "file": "agent-sdk/session-storage.md"
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits": {
       "lastmod": "2026-11-12T22:56:55.476Z",
       "hash": "0cd60cadc3fda9d8",
       "file": "claude-apps-gateway-spend-limits.md"
+    },
+    "https://code.claude.com/docs/en/checkpointing": {
+      "lastmod": "2026-11-28T18:57:09.927Z",
+      "hash": "fc88bec6117f43e2",
+      "file": "checkpointing.md"
+    },
+    "https://code.claude.com/docs/en/claude-apps-gateway": {
+      "lastmod": "2026-11-28T19:20:39.015Z",
+      "hash": "8f2a93e12ba713fe",
+      "file": "claude-apps-gateway.md"
     },
     "https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed": {
       "lastmod": "2026-11-14T15:44:14.456Z",
@@ -268,93 +303,103 @@
       "file": "claude-models-on-google-cloud-anthropic-managed.md"
     },
     "https://code.claude.com/docs/en/chrome": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "3301c32f2894f4a4",
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "7f8f2538d799ff9d",
       "file": "chrome.md"
     },
-    "https://code.claude.com/docs/en/claude-apps-gateway": {
-      "lastmod": "2026-11-18T22:50:55.067Z",
-      "hash": "06445c361c615d85",
-      "file": "claude-apps-gateway.md"
-    },
-    "https://code.claude.com/docs/en/claude-security": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "066e0c992efe84f4",
-      "file": "claude-security.md"
-    },
-    "https://code.claude.com/docs/en/claude-platform-on-aws": {
-      "lastmod": "2026-11-20T16:02:22.938Z",
-      "hash": "3e63703ac9281cb9",
-      "file": "claude-platform-on-aws.md"
+    "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp": {
+      "lastmod": "2026-11-23T04:15:19.207Z",
+      "hash": "01e508fb97defedb",
+      "file": "claude-apps-gateway-on-gcp.md"
     },
     "https://code.claude.com/docs/en/claude-apps-gateway-deploy": {
-      "lastmod": "2026-11-19T19:24:21.617Z",
-      "hash": "3a870086a04bbb73",
+      "lastmod": "2026-11-28T18:35:01.302Z",
+      "hash": "01e2fc497598556e",
       "file": "claude-apps-gateway-deploy.md"
     },
-    "https://code.claude.com/docs/en/claude-directory": {
-      "lastmod": "2026-11-20T16:03:33.079Z",
-      "hash": "129068082d8ef0c6",
-      "file": "claude-directory.md"
-    },
-    "https://code.claude.com/docs/en/code-review": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "78ff48627f8e08e5",
-      "file": "code-review.md"
-    },
     "https://code.claude.com/docs/en/claude-code-on-the-web": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "c2274952d5cbb3f7",
+      "lastmod": "2026-11-28T18:39:25.908Z",
+      "hash": "8222fb9d031f3d6b",
       "file": "claude-code-on-the-web.md"
     },
+    "https://code.claude.com/docs/en/claude-platform-on-aws": {
+      "lastmod": "2026-11-24T17:31:43.081Z",
+      "hash": "09d97383f9105bd2",
+      "file": "claude-platform-on-aws.md"
+    },
+    "https://code.claude.com/docs/en/claude-directory": {
+      "lastmod": "2026-11-28T18:34:27.352Z",
+      "hash": "8302bad7d41c2a7c",
+      "file": "claude-directory.md"
+    },
+    "https://code.claude.com/docs/en/claude-ship": {
+      "lastmod": "2026-11-23T19:52:09.246Z",
+      "hash": "b743c1e09f652a2d",
+      "file": "claude-ship.md"
+    },
+    "https://code.claude.com/docs/en/claude-projects": {
+      "lastmod": "2026-11-28T18:51:01.187Z",
+      "hash": "2f2febb6f0061b93",
+      "file": "claude-projects.md"
+    },
+    "https://code.claude.com/docs/en/claude-security": {
+      "lastmod": "2026-11-26T03:59:22.239Z",
+      "hash": "8cc2ed048d551f7f",
+      "file": "claude-security.md"
+    },
     "https://code.claude.com/docs/en/claude-apps-gateway-config": {
-      "lastmod": "2026-11-17T02:32:06.068Z",
-      "hash": "c110ccb1294b9d24",
+      "lastmod": "2026-11-24T18:21:55.560Z",
+      "hash": "cf08fecba9a79c23",
       "file": "claude-apps-gateway-config.md"
     },
-    "https://code.claude.com/docs/en/code-review-customize": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "c91cb33597d17add",
-      "file": "code-review-customize.md"
-    },
-    "https://code.claude.com/docs/en/code-review-local": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "092b76076a9fad31",
-      "file": "code-review-local.md"
-    },
     "https://code.claude.com/docs/en/cli-reference": {
-      "lastmod": "2026-11-19T23:06:05.242Z",
-      "hash": "f94e8aa049e5d1e9",
+      "lastmod": "2026-11-28T19:04:46.283Z",
+      "hash": "da4c034c874ed3f5",
       "file": "cli-reference.md"
     },
     "https://code.claude.com/docs/en/cloud-environments": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "83b79d0bc3aa6152",
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "31e38896dbbeb74e",
       "file": "cloud-environments.md"
     },
+    "https://code.claude.com/docs/en/code-review": {
+      "lastmod": "2026-11-29T00:06:10.141Z",
+      "hash": "e5eaa8d936f90e7f",
+      "file": "code-review.md"
+    },
+    "https://code.claude.com/docs/en/code-mode": {
+      "lastmod": "2026-11-28T18:45:28.392Z",
+      "hash": "710b6ec0b9bc4661",
+      "file": "code-mode.md"
+    },
     "https://code.claude.com/docs/en/code-review-costs": {
-      "lastmod": "2026-11-17T00:11:29.845Z",
-      "hash": "92b3ac64aeefed5f",
+      "lastmod": "2026-11-23T20:05:00.596Z",
+      "hash": "6e5682dc6b7c91d3",
       "file": "code-review-costs.md"
     },
-    "https://code.claude.com/docs/en/claude-projects": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "ba10b2d56da88ec3",
-      "file": "claude-projects.md"
+    "https://code.claude.com/docs/en/common-workflows": {
+      "lastmod": "2026-11-19T23:01:23.166Z",
+      "hash": "9d44630362418bf6",
+      "file": "common-workflows.md"
     },
-    "https://code.claude.com/docs/en/communications-kit": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "802da0c10708a7b8",
-      "file": "communications-kit.md"
+    "https://code.claude.com/docs/en/code-review-customize": {
+      "lastmod": "2026-11-29T00:06:10.141Z",
+      "hash": "41fc62841b48af1f",
+      "file": "code-review-customize.md"
     },
-    "https://code.claude.com/docs/en/code-review-pull-requests": {
-      "lastmod": "2026-11-18T19:40:15.873Z",
-      "hash": "10443e3e651b5ae3",
-      "file": "code-review-pull-requests.md"
+    "https://code.claude.com/docs/en/code-review-local": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "69708d348024fb5a",
+      "file": "code-review-local.md"
+    },
+    "https://code.claude.com/docs/en/context-window": {
+      "lastmod": "2026-11-17T02:27:54.350Z",
+      "hash": "c61686187b588e46",
+      "file": "context-window.md"
     },
     "https://code.claude.com/docs/en/code-review-troubleshooting": {
-      "lastmod": "2026-11-18T19:40:15.873Z",
-      "hash": "53448e75c4d5f596",
+      "lastmod": "2026-11-24T22:32:13.808Z",
+      "hash": "14401c8dc0933772",
       "file": "code-review-troubleshooting.md"
     },
     "https://code.claude.com/docs/en/corporate-launcher": {
@@ -362,185 +407,180 @@
       "hash": "bb8d1a8d8d9056a0",
       "file": "corporate-launcher.md"
     },
-    "https://code.claude.com/docs/en/code-mode": {
-      "lastmod": "2026-11-20T23:28:53.262Z",
-      "hash": "b0d598e25bd31df8",
-      "file": "code-mode.md"
-    },
     "https://code.claude.com/docs/en/code-review-setup": {
-      "lastmod": "2026-11-19T22:57:10.414Z",
-      "hash": "d66b6fa5445d3a46",
+      "lastmod": "2026-11-28T18:35:01.302Z",
+      "hash": "49d44815113a3b82",
       "file": "code-review-setup.md"
     },
-    "https://code.claude.com/docs/en/common-workflows": {
-      "lastmod": "2026-11-19T23:01:23.166Z",
-      "hash": "9d44630362418bf6",
-      "file": "common-workflows.md"
-    },
-    "https://code.claude.com/docs/en/debug-your-config": {
-      "lastmod": "2026-11-14T16:02:38.584Z",
-      "hash": "39eccc7f88f52f10",
-      "file": "debug-your-config.md"
-    },
-    "https://code.claude.com/docs/en/deep-links": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "9a2ba767a17696dd",
-      "file": "deep-links.md"
-    },
-    "https://code.claude.com/docs/en/commands": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "84fa61392cb50268",
-      "file": "commands.md"
-    },
-    "https://code.claude.com/docs/en/computer-use": {
-      "lastmod": "2026-11-19T22:57:10.414Z",
-      "hash": "ed52560ef42cf02a",
-      "file": "computer-use.md"
-    },
-    "https://code.claude.com/docs/en/desktop-linux": {
-      "lastmod": "2026-11-13T05:47:48.975Z",
-      "hash": "540ff6486cd12793",
-      "file": "desktop-linux.md"
-    },
-    "https://code.claude.com/docs/en/desktop-quickstart": {
-      "lastmod": "2026-10-30T17:44:30.704Z",
-      "hash": "8373938bcf8d3153",
-      "file": "desktop-quickstart.md"
-    },
-    "https://code.claude.com/docs/en/costs": {
-      "lastmod": "2026-11-22T18:55:45.234Z",
-      "hash": "ef4d5c4235bc23e3",
-      "file": "costs.md"
-    },
-    "https://code.claude.com/docs/en/desktop-wsl": {
-      "lastmod": "2026-10-19T19:44:55.657Z",
-      "hash": "887bdabff86b2c62",
-      "file": "desktop-wsl.md"
-    },
-    "https://code.claude.com/docs/en/context-window": {
-      "lastmod": "2026-11-17T02:27:54.350Z",
-      "hash": "c61686187b588e46",
-      "file": "context-window.md"
-    },
-    "https://code.claude.com/docs/en/cross-session-messaging": {
-      "lastmod": "2026-11-19T19:22:40.641Z",
-      "hash": "d68cba02a8597a58",
-      "file": "cross-session-messaging.md"
+    "https://code.claude.com/docs/en/code-review-pull-requests": {
+      "lastmod": "2026-11-28T19:19:48.517Z",
+      "hash": "e5844df948731d80",
+      "file": "code-review-pull-requests.md"
     },
     "https://code.claude.com/docs/en/data-usage": {
       "lastmod": "2026-11-17T18:11:59.788Z",
       "hash": "8853a1986ffd6471",
       "file": "data-usage.md"
     },
-    "https://code.claude.com/docs/en/fast-mode": {
-      "lastmod": "2026-11-14T15:58:10.684Z",
-      "hash": "d465037ac1c7ba58",
-      "file": "fast-mode.md"
+    "https://code.claude.com/docs/en/communications-kit": {
+      "lastmod": "2026-11-23T19:52:09.246Z",
+      "hash": "c9a856a85ca4564f",
+      "file": "communications-kit.md"
+    },
+    "https://code.claude.com/docs/en/commands": {
+      "lastmod": "2026-11-28T18:21:05.293Z",
+      "hash": "1409d031e16f0d50",
+      "file": "commands.md"
+    },
+    "https://code.claude.com/docs/en/debug-your-config": {
+      "lastmod": "2026-11-25T05:58:25.379Z",
+      "hash": "f23dd2450f7d0108",
+      "file": "debug-your-config.md"
+    },
+    "https://code.claude.com/docs/en/computer-use": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "53d76ccc38f3ee36",
+      "file": "computer-use.md"
+    },
+    "https://code.claude.com/docs/en/changelog": {
+      "lastmod": "2026-11-25T01:37:56.849Z",
+      "hash": "beacac96daa7b0f7",
+      "file": "changelog.md"
+    },
+    "https://code.claude.com/docs/en/cross-session-messaging": {
+      "lastmod": "2026-11-28T19:20:39.015Z",
+      "hash": "8c05fac7658a3c86",
+      "file": "cross-session-messaging.md"
     },
     "https://code.claude.com/docs/en/desktop-ios-simulator": {
-      "lastmod": "2026-11-19T19:10:03.846Z",
-      "hash": "54ef0dbb48a74bc3",
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "184a9fe9f2b7b087",
       "file": "desktop-ios-simulator.md"
     },
-    "https://code.claude.com/docs/en/features-overview": {
-      "lastmod": "2026-11-13T23:18:14.662Z",
-      "hash": "efc49e737525802a",
-      "file": "features-overview.md"
+    "https://code.claude.com/docs/en/deep-links": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "4d64afda0bac880b",
+      "file": "deep-links.md"
+    },
+    "https://code.claude.com/docs/en/desktop-wsl": {
+      "lastmod": "2026-10-19T19:44:55.657Z",
+      "hash": "887bdabff86b2c62",
+      "file": "desktop-wsl.md"
     },
     "https://code.claude.com/docs/en/devcontainer": {
       "lastmod": "2026-11-20T23:33:39.604Z",
       "hash": "bf6a1f6dd2786d04",
       "file": "devcontainer.md"
     },
+    "https://code.claude.com/docs/en/costs": {
+      "lastmod": "2026-11-25T05:58:25.379Z",
+      "hash": "a77557a9985a8e59",
+      "file": "costs.md"
+    },
+    "https://code.claude.com/docs/en/desktop-linux": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "020c448073312b8d",
+      "file": "desktop-linux.md"
+    },
+    "https://code.claude.com/docs/en/desktop-quickstart": {
+      "lastmod": "2026-11-24T17:37:29.704Z",
+      "hash": "2654c3ef92595a7a",
+      "file": "desktop-quickstart.md"
+    },
+    "https://code.claude.com/docs/en/desktop": {
+      "lastmod": "2026-11-30T02:40:05.497Z",
+      "hash": "9ce0ce1f6ce678af",
+      "file": "desktop.md"
+    },
     "https://code.claude.com/docs/en/gateways": {
       "lastmod": "2026-11-12T23:12:01.803Z",
       "hash": "e43db69c4b2a7763",
       "file": "gateways.md"
-    },
-    "https://code.claude.com/docs/en/changelog": {
-      "lastmod": "2026-11-20T22:39:01.713Z",
-      "hash": "bcdb93cb7e0002b8",
-      "file": "changelog.md"
-    },
-    "https://code.claude.com/docs/en/desktop": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "d5a6abe56902d245",
-      "file": "desktop.md"
-    },
-    "https://code.claude.com/docs/en/feature-availability": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "46c5fbe9e3573e5d",
-      "file": "feature-availability.md"
-    },
-    "https://code.claude.com/docs/en/fullscreen": {
-      "lastmod": "2026-11-19T02:16:00.978Z",
-      "hash": "d35a2ce0464cba98",
-      "file": "fullscreen.md"
-    },
-    "https://code.claude.com/docs/en/gitlab-ci-cd": {
-      "lastmod": "2026-08-29T04:34:32.627Z",
-      "hash": "c0786bbeeb973c89",
-      "file": "gitlab-ci-cd.md"
     },
     "https://code.claude.com/docs/en/github-actions": {
       "lastmod": "2026-11-19T19:22:40.641Z",
       "hash": "584a1e56f0aacc3e",
       "file": "github-actions.md"
     },
-    "https://code.claude.com/docs/en/desktop-scheduled-tasks": {
-      "lastmod": "2026-11-17T18:15:00.342Z",
-      "hash": "10648ce06fa1ea4d",
-      "file": "desktop-scheduled-tasks.md"
-    },
-    "https://code.claude.com/docs/en/google-vertex-ai": {
-      "lastmod": "2026-11-14T14:44:26.443Z",
-      "hash": "c290994e64b6ae8c",
-      "file": "google-vertex-ai.md"
-    },
-    "https://code.claude.com/docs/en/hipaa-setup": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "60c4ce4cc2f5a0d2",
-      "file": "hipaa-setup.md"
-    },
-    "https://code.claude.com/docs/en/env-vars": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "5c1a36a534df3152",
-      "file": "env-vars.md"
-    },
-    "https://code.claude.com/docs/en/github-enterprise-server": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "155e4d6d2d2378bc",
-      "file": "github-enterprise-server.md"
-    },
-    "https://code.claude.com/docs/en/glossary": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "1d5efca2b6500f2a",
-      "file": "glossary.md"
-    },
     "https://code.claude.com/docs/en/github-actions-cloud-providers": {
       "lastmod": "2026-11-19T02:16:59.735Z",
       "hash": "d16a2f3e47021650",
       "file": "github-actions-cloud-providers.md"
     },
-    "https://code.claude.com/docs/en/jetbrains": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "488a0cba98c2e6df",
-      "file": "jetbrains.md"
+    "https://code.claude.com/docs/en/feature-availability": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "e204ca3451fe2b5e",
+      "file": "feature-availability.md"
+    },
+    "https://code.claude.com/docs/en/fast-mode": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "6a4f16862f23c733",
+      "file": "fast-mode.md"
+    },
+    "https://code.claude.com/docs/en/features-overview": {
+      "lastmod": "2026-11-25T02:18:16.802Z",
+      "hash": "d7608d5adefaf75b",
+      "file": "features-overview.md"
     },
     "https://code.claude.com/docs/en/goal": {
       "lastmod": "2026-11-21T00:08:09.067Z",
       "hash": "a967e8db746060a3",
       "file": "goal.md"
     },
-    "https://code.claude.com/docs/en/hooks-guide": {
-      "lastmod": "2026-11-21T00:12:29.157Z",
-      "hash": "fd2e7facf95bfb07",
-      "file": "hooks-guide.md"
+    "https://code.claude.com/docs/en/desktop-scheduled-tasks": {
+      "lastmod": "2026-11-30T02:39:43.174Z",
+      "hash": "e1f442a2fdc43492",
+      "file": "desktop-scheduled-tasks.md"
+    },
+    "https://code.claude.com/docs/en/fullscreen": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "acb87dcea52c298e",
+      "file": "fullscreen.md"
+    },
+    "https://code.claude.com/docs/en/hipaa-setup": {
+      "lastmod": "2026-11-12T22:56:55.476Z",
+      "hash": "60c4ce4cc2f5a0d2",
+      "file": "hipaa-setup.md"
+    },
+    "https://code.claude.com/docs/en/github-enterprise-server": {
+      "lastmod": "2026-11-23T20:05:00.596Z",
+      "hash": "e96d85c2fb28e335",
+      "file": "github-enterprise-server.md"
+    },
+    "https://code.claude.com/docs/en/env-vars": {
+      "lastmod": "2026-11-28T19:08:46.251Z",
+      "hash": "9099263dfb32a740",
+      "file": "env-vars.md"
+    },
+    "https://code.claude.com/docs/en/google-vertex-ai": {
+      "lastmod": "2026-11-28T23:56:09.966Z",
+      "hash": "c3a01d37576bbce0",
+      "file": "google-vertex-ai.md"
+    },
+    "https://code.claude.com/docs/en/glossary": {
+      "lastmod": "2026-11-28T18:57:09.927Z",
+      "hash": "93d44a35ef91494e",
+      "file": "glossary.md"
+    },
+    "https://code.claude.com/docs/en/jetbrains": {
+      "lastmod": "2026-11-12T22:56:55.476Z",
+      "hash": "488a0cba98c2e6df",
+      "file": "jetbrains.md"
     },
     "https://code.claude.com/docs/en/headless": {
-      "lastmod": "2026-11-19T22:47:01.831Z",
-      "hash": "eae22eba29efbd00",
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "8c65fc9a7ef5a443",
       "file": "headless.md"
+    },
+    "https://code.claude.com/docs/en/errors": {
+      "lastmod": "2026-11-29T17:33:33.156Z",
+      "hash": "e7c6d7ce8474cb97",
+      "file": "errors.md"
+    },
+    "https://code.claude.com/docs/en/hooks-guide": {
+      "lastmod": "2026-11-29T00:01:48.941Z",
+      "hash": "603ffb7d10e9009b",
+      "file": "hooks-guide.md"
     },
     "https://code.claude.com/docs/en/legal-and-compliance": {
       "lastmod": "2026-10-30T17:44:30.688Z",
@@ -552,95 +592,95 @@
       "hash": "18085351a5aa7a2e",
       "file": "llm-gateway.md"
     },
-    "https://code.claude.com/docs/en/llm-gateway-connect": {
-      "lastmod": "2026-11-12T23:12:01.803Z",
-      "hash": "66a220c65179fe26",
-      "file": "llm-gateway-connect.md"
-    },
-    "https://code.claude.com/docs/en/how-claude-code-works": {
-      "lastmod": "2026-11-21T00:10:27.422Z",
-      "hash": "23891c1c03c0ded7",
-      "file": "how-claude-code-works.md"
-    },
-    "https://code.claude.com/docs/en/errors": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "ceb9db000a7b7e66",
-      "file": "errors.md"
-    },
-    "https://code.claude.com/docs/en/hooks": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "157474a4d932ce3a",
-      "file": "hooks.md"
+    "https://code.claude.com/docs/en/large-codebases": {
+      "lastmod": "2026-11-25T02:18:16.802Z",
+      "hash": "672c530f0ba7e267",
+      "file": "large-codebases.md"
     },
     "https://code.claude.com/docs/en/interactive-mode": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "8c7e3c3b67bfa537",
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "ede53ee41dde202c",
       "file": "interactive-mode.md"
-    },
-    "https://code.claude.com/docs/en/keybindings": {
-      "lastmod": "2026-11-19T22:44:32.393Z",
-      "hash": "cd004eb4b6c602dc",
-      "file": "keybindings.md"
-    },
-    "https://code.claude.com/docs/en/large-codebases": {
-      "lastmod": "2026-11-19T23:05:45.629Z",
-      "hash": "f5d723ccd1962a06",
-      "file": "large-codebases.md"
     },
     "https://code.claude.com/docs/en/llm-gateway-rollout": {
       "lastmod": "2026-11-19T19:03:27.603Z",
       "hash": "c1a11971392682cb",
       "file": "llm-gateway-rollout.md"
     },
-    "https://code.claude.com/docs/en/llm-gateway-protocol": {
-      "lastmod": "2026-11-16T21:01:03.520Z",
-      "hash": "69d37ce069cd6825",
-      "file": "llm-gateway-protocol.md"
+    "https://code.claude.com/docs/en/keybindings": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "a5ed233af9fa7970",
+      "file": "keybindings.md"
     },
-    "https://code.claude.com/docs/en/managed-mcp": {
-      "lastmod": "2026-11-20T16:02:22.938Z",
-      "hash": "01406ed61e802b1a",
-      "file": "managed-mcp.md"
+    "https://code.claude.com/docs/en/gitlab-ci-cd": {
+      "lastmod": "2026-11-29T00:04:57.910Z",
+      "hash": "1a1a189b574c6886",
+      "file": "gitlab-ci-cd.md"
     },
-    "https://code.claude.com/docs/en/memory": {
-      "lastmod": "2026-11-21T00:10:27.422Z",
-      "hash": "d35ddbfd46468262",
-      "file": "memory.md"
-    },
-    "https://code.claude.com/docs/en/managed-settings": {
-      "lastmod": "2026-11-21T00:13:40.376Z",
-      "hash": "f805ded23691942d",
-      "file": "managed-settings.md"
-    },
-    "https://code.claude.com/docs/en/output-styles": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "74bc7dfd0e61dc4a",
-      "file": "output-styles.md"
-    },
-    "https://code.claude.com/docs/en/overview": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "966993397d19e6a8",
-      "file": "overview.md"
+    "https://code.claude.com/docs/en/hooks": {
+      "lastmod": "2026-11-29T00:01:48.941Z",
+      "hash": "2d47606a51923554",
+      "file": "hooks.md"
     },
     "https://code.claude.com/docs/en/mcp-quickstart": {
       "lastmod": "2026-11-19T22:43:02.323Z",
       "hash": "f2b0c9704b2348d2",
       "file": "mcp-quickstart.md"
     },
+    "https://code.claude.com/docs/en/llm-gateway-connect": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "cf561ea099b6611d",
+      "file": "llm-gateway-connect.md"
+    },
+    "https://code.claude.com/docs/en/llm-gateway-protocol": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "179829f8dde2f457",
+      "file": "llm-gateway-protocol.md"
+    },
+    "https://code.claude.com/docs/en/managed-mcp": {
+      "lastmod": "2026-11-28T18:34:27.352Z",
+      "hash": "ff34d8b0ceb8bb5d",
+      "file": "managed-mcp.md"
+    },
+    "https://code.claude.com/docs/en/memory": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "7e52db857de441b3",
+      "file": "memory.md"
+    },
+    "https://code.claude.com/docs/en/managed-settings": {
+      "lastmod": "2026-11-25T16:53:15.184Z",
+      "hash": "b1630f0456ed3a8f",
+      "file": "managed-settings.md"
+    },
     "https://code.claude.com/docs/en/microsoft-foundry": {
-      "lastmod": "2026-11-21T00:13:40.376Z",
-      "hash": "0f033cdc09ba33b9",
+      "lastmod": "2026-11-28T18:35:01.302Z",
+      "hash": "33df3498e74cc48c",
       "file": "microsoft-foundry.md"
     },
     "https://code.claude.com/docs/en/mobile": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "c58cd96c297d33d9",
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "06880f66d1c7e2b8",
       "file": "mobile.md"
     },
-    "https://code.claude.com/docs/en/mcp": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "924c650e4b72f600",
-      "file": "mcp.md"
+    "https://code.claude.com/docs/en/model-config": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "86383ba8a46d6856",
+      "file": "model-config.md"
+    },
+    "https://code.claude.com/docs/en/network-config": {
+      "lastmod": "2026-11-25T02:13:44.006Z",
+      "hash": "f3a8a3a2562d38b8",
+      "file": "network-config.md"
+    },
+    "https://code.claude.com/docs/en/overview": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "c7a21c8546eabeca",
+      "file": "overview.md"
+    },
+    "https://code.claude.com/docs/en/output-styles": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "d537fc44affb55c3",
+      "file": "output-styles.md"
     },
     "https://code.claude.com/docs/en/plugins/anthropic-marketplaces": {
       "lastmod": "2026-11-12T22:56:55.476Z",
@@ -652,314 +692,344 @@
       "hash": "3ffe67731f851b2c",
       "file": "plugins/cli-hints.md"
     },
-    "https://code.claude.com/docs/en/network-config": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "97dafaee4c121b77",
-      "file": "network-config.md"
-    },
-    "https://code.claude.com/docs/en/permission-modes": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "e80847abc712e0d0",
-      "file": "permission-modes.md"
-    },
-    "https://code.claude.com/docs/en/model-config": {
-      "lastmod": "2026-11-19T23:05:45.629Z",
-      "hash": "0eb85bfd05da1948",
-      "file": "model-config.md"
-    },
-    "https://code.claude.com/docs/en/monitoring-usage": {
-      "lastmod": "2026-11-19T23:01:23.166Z",
-      "hash": "056e86720f4bca87",
-      "file": "monitoring-usage.md"
-    },
     "https://code.claude.com/docs/en/platforms": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "9ad9b8367594a90d",
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "cf2211e9a39fbc7a",
       "file": "platforms.md"
     },
-    "https://code.claude.com/docs/en/plugin-evals": {
-      "lastmod": "2026-11-18T19:34:30.584Z",
-      "hash": "f612b7a35aa589f2",
-      "file": "plugin-evals.md"
-    },
-    "https://code.claude.com/docs/en/permissions": {
-      "lastmod": "2026-11-20T23:28:17.352Z",
-      "hash": "773e0aa8644bc8ee",
-      "file": "permissions.md"
-    },
-    "https://code.claude.com/docs/en/plugins/code-intelligence": {
-      "lastmod": "2026-11-19T22:45:47.010Z",
-      "hash": "9a5779ce800be0ac",
-      "file": "plugins/code-intelligence.md"
-    },
-    "https://code.claude.com/docs/en/plugins/create-marketplace": {
-      "lastmod": "2026-11-19T22:45:47.010Z",
-      "hash": "b7f322230ff0e371",
-      "file": "plugins/create-marketplace.md"
-    },
-    "https://code.claude.com/docs/en/plugins/cli-reference": {
-      "lastmod": "2026-11-21T00:16:25.432Z",
-      "hash": "b20242c4f98eb8f3",
-      "file": "plugins/cli-reference.md"
-    },
-    "https://code.claude.com/docs/en/plugins/create": {
-      "lastmod": "2026-11-19T21:14:13.983Z",
-      "hash": "d3cf342ac0441cb1",
-      "file": "plugins/create.md"
+    "https://code.claude.com/docs/en/monitoring-usage": {
+      "lastmod": "2026-11-28T19:20:39.015Z",
+      "hash": "3b86718c7f9dba8a",
+      "file": "monitoring-usage.md"
     },
     "https://code.claude.com/docs/en/plugins/components": {
       "lastmod": "2026-11-22T18:49:27.438Z",
       "hash": "1737d81c9c68f055",
       "file": "plugins/components.md"
     },
-    "https://code.claude.com/docs/en/plugins/host-marketplace": {
-      "lastmod": "2026-11-19T02:14:10.810Z",
-      "hash": "3171e4023e590b26",
-      "file": "plugins/host-marketplace.md"
+    "https://code.claude.com/docs/en/permissions": {
+      "lastmod": "2026-11-29T00:04:57.910Z",
+      "hash": "78c17f32b6e47263",
+      "file": "permissions.md"
+    },
+    "https://code.claude.com/docs/en/plugins/create-marketplace": {
+      "lastmod": "2026-11-19T22:45:47.010Z",
+      "hash": "b7f322230ff0e371",
+      "file": "plugins/create-marketplace.md"
     },
     "https://code.claude.com/docs/en/plugins/dependencies": {
       "lastmod": "2026-11-19T21:14:13.983Z",
       "hash": "9aadf3651b8c9c43",
       "file": "plugins/dependencies.md"
     },
-    "https://code.claude.com/docs/en/plugins/mods/create": {
-      "lastmod": "2026-11-13T21:50:48.788Z",
-      "hash": "d75d7e3fa6eb90bf",
-      "file": "plugins/mods/create.md"
+    "https://code.claude.com/docs/en/mcp": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "5cb69a8c51e05033",
+      "file": "mcp.md"
     },
-    "https://code.claude.com/docs/en/plugins/loading": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "58ad355ffc70c699",
-      "file": "plugins/loading.md"
+    "https://code.claude.com/docs/en/how-claude-code-works": {
+      "lastmod": "2026-11-28T18:57:09.927Z",
+      "hash": "9e1d6e911a853be4",
+      "file": "how-claude-code-works.md"
+    },
+    "https://code.claude.com/docs/en/plugins/create": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "f113c82441cac6da",
+      "file": "plugins/create.md"
+    },
+    "https://code.claude.com/docs/en/plugins/code-intelligence": {
+      "lastmod": "2026-11-29T00:00:00.327Z",
+      "hash": "48d19c7094dc5adc",
+      "file": "plugins/code-intelligence.md"
+    },
+    "https://code.claude.com/docs/en/plugins/cli-reference": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "0ef3cee6478f58c5",
+      "file": "plugins/cli-reference.md"
     },
     "https://code.claude.com/docs/en/plugins/measure": {
       "lastmod": "2026-11-19T02:14:10.810Z",
       "hash": "c24bbbadf8795a1c",
       "file": "plugins/measure.md"
     },
-    "https://code.claude.com/docs/en/plugins/mods/gallery": {
-      "lastmod": "2026-11-13T21:39:52.055Z",
-      "hash": "44a9f8dc72c7ea0a",
-      "file": "plugins/mods/gallery.md"
+    "https://code.claude.com/docs/en/permission-modes": {
+      "lastmod": "2026-11-25T02:13:44.006Z",
+      "hash": "a0a9337806f1cc91",
+      "file": "permission-modes.md"
+    },
+    "https://code.claude.com/docs/en/plugin-evals": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "df1ae38591bc368f",
+      "file": "plugin-evals.md"
+    },
+    "https://code.claude.com/docs/en/plugins/host-marketplace": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "cf6cf7eaf1822de7",
+      "file": "plugins/host-marketplace.md"
     },
     "https://code.claude.com/docs/en/plugins/install": {
-      "lastmod": "2026-11-22T18:49:27.438Z",
-      "hash": "70cbacb4d10926cb",
+      "lastmod": "2026-11-23T20:38:10.597Z",
+      "hash": "bb717693c2f02b9a",
       "file": "plugins/install.md"
     },
-    "https://code.claude.com/docs/en/plugins/mods/admin": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "c6399222169937ac",
-      "file": "plugins/mods/admin.md"
-    },
-    "https://code.claude.com/docs/en/plugins/manifest-reference": {
-      "lastmod": "2026-11-20T16:02:22.938Z",
-      "hash": "6d2d7ad4b87c4af4",
-      "file": "plugins/manifest-reference.md"
+    "https://code.claude.com/docs/en/plugins/loading": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "c5b2e5677ba0d322",
+      "file": "plugins/loading.md"
     },
     "https://code.claude.com/docs/en/plugins/marketplace-reference": {
-      "lastmod": "2026-11-17T16:24:54.872Z",
-      "hash": "e4549a3fb8c2895f",
+      "lastmod": "2026-11-28T18:29:12.147Z",
+      "hash": "4f38a9eda591e607",
       "file": "plugins/marketplace-reference.md"
     },
     "https://code.claude.com/docs/en/plugins/mods/api": {
-      "lastmod": "2026-11-20T23:34:13.146Z",
-      "hash": "4b04edc511a6a15b",
+      "lastmod": "2026-11-28T18:42:20.378Z",
+      "hash": "d2dd4da75b0796f7",
       "file": "plugins/mods/api.md"
     },
+    "https://code.claude.com/docs/en/plugins/mods/admin": {
+      "lastmod": "2026-11-24T18:30:08.426Z",
+      "hash": "abc6e597e7e85361",
+      "file": "plugins/mods/admin.md"
+    },
+    "https://code.claude.com/docs/en/plugins/mods/events": {
+      "lastmod": "2026-11-28T19:16:24.181Z",
+      "hash": "0f7fe5d4a2e97720",
+      "file": "plugins/mods/events.md"
+    },
+    "https://code.claude.com/docs/en/plugins/mods/gallery": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "48ce6b6a2b4f7cc6",
+      "file": "plugins/mods/gallery.md"
+    },
+    "https://code.claude.com/docs/en/plugins/mods/create": {
+      "lastmod": "2026-11-25T00:56:15.850Z",
+      "hash": "89dd52f97b5e246c",
+      "file": "plugins/mods/create.md"
+    },
     "https://code.claude.com/docs/en/plugins/mods/overview": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "5a4b5ffd892271c8",
+      "lastmod": "2026-11-25T01:03:33.053Z",
+      "hash": "f21a6c66135d0915",
       "file": "plugins/mods/overview.md"
     },
     "https://code.claude.com/docs/en/plugins/mods/interface": {
-      "lastmod": "2026-11-20T23:34:13.146Z",
-      "hash": "b4766bca62b1cc6b",
+      "lastmod": "2026-11-28T23:57:04.931Z",
+      "hash": "956583b2c37252ab",
       "file": "plugins/mods/interface.md"
     },
-    "https://code.claude.com/docs/en/plugins/mods/test": {
-      "lastmod": "2026-11-16T22:20:32.095Z",
-      "hash": "ecd103b6b851eaaf",
-      "file": "plugins/mods/test.md"
-    },
-    "https://code.claude.com/docs/en/plugins/mods/events": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "459f18ed86392ed3",
-      "file": "plugins/mods/events.md"
-    },
-    "https://code.claude.com/docs/en/plugins/mods/troubleshoot": {
-      "lastmod": "2026-11-19T02:16:00.978Z",
-      "hash": "782ac923e4f73ee0",
-      "file": "plugins/mods/troubleshoot.md"
-    },
-    "https://code.claude.com/docs/en/plugins/org": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "ea97133fab3ce59a",
-      "file": "plugins/org.md"
-    },
     "https://code.claude.com/docs/en/plugins/mods/reference": {
-      "lastmod": "2026-11-20T23:34:13.146Z",
-      "hash": "bde0fc57079080f4",
+      "lastmod": "2026-11-28T18:39:55.432Z",
+      "hash": "f2c9559eb75331db",
       "file": "plugins/mods/reference.md"
-    },
-    "https://code.claude.com/docs/en/plugins/publish": {
-      "lastmod": "2026-11-17T16:24:54.872Z",
-      "hash": "83da0dae13e713af",
-      "file": "plugins/publish.md"
-    },
-    "https://code.claude.com/docs/en/prompt-library": {
-      "lastmod": "2026-10-07T17:14:22.817Z",
-      "hash": "4cb8c142ce146d49",
-      "file": "prompt-library.md"
-    },
-    "https://code.claude.com/docs/en/plugins/overview": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "3bd245136a86935c",
-      "file": "plugins/overview.md"
-    },
-    "https://code.claude.com/docs/en/plugins/relevance": {
-      "lastmod": "2026-11-19T23:05:45.629Z",
-      "hash": "7f523425adf9799d",
-      "file": "plugins/relevance.md"
-    },
-    "https://code.claude.com/docs/en/prompt-caching": {
-      "lastmod": "2026-11-20T16:02:22.938Z",
-      "hash": "e464adca63cd5c66",
-      "file": "prompt-caching.md"
-    },
-    "https://code.claude.com/docs/en/plugins/troubleshooting": {
-      "lastmod": "2026-11-20T23:34:13.146Z",
-      "hash": "eedac9d0d9b4cb3b",
-      "file": "plugins/troubleshooting.md"
     },
     "https://code.claude.com/docs/en/plugins/security": {
       "lastmod": "2026-11-22T18:48:14.504Z",
       "hash": "cc2853ed238d1415",
       "file": "plugins/security.md"
     },
-    "https://code.claude.com/docs/en/quickstart": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "a03b7b51866f1832",
-      "file": "quickstart.md"
+    "https://code.claude.com/docs/en/plugins/mods/troubleshoot": {
+      "lastmod": "2026-11-25T00:57:46.837Z",
+      "hash": "6a78f334afcd5fe2",
+      "file": "plugins/mods/troubleshoot.md"
     },
-    "https://code.claude.com/docs/en/self-hosted-environments": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "33bed9e7f6541408",
-      "file": "self-hosted-environments.md"
+    "https://code.claude.com/docs/en/plugins/mods/test": {
+      "lastmod": "2026-11-25T00:57:46.837Z",
+      "hash": "fab0d9574a4c7f59",
+      "file": "plugins/mods/test.md"
     },
-    "https://code.claude.com/docs/en/sandbox-environments": {
-      "lastmod": "2026-11-19T19:51:20.402Z",
-      "hash": "f3c482d1ba678403",
-      "file": "sandbox-environments.md"
+    "https://code.claude.com/docs/en/plugins/org": {
+      "lastmod": "2026-11-28T18:20:43.360Z",
+      "hash": "468d122d00372e49",
+      "file": "plugins/org.md"
     },
-    "https://code.claude.com/docs/en/remote-control": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "c5420bfad3b0d409",
-      "file": "remote-control.md"
+    "https://code.claude.com/docs/en/plugins/relevance": {
+      "lastmod": "2026-11-28T18:29:12.147Z",
+      "hash": "8b793c5a44564be5",
+      "file": "plugins/relevance.md"
     },
-    "https://code.claude.com/docs/en/self-hosted-environments-identity": {
-      "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "cdc61ddd74e52d57",
-      "file": "self-hosted-environments-identity.md"
+    "https://code.claude.com/docs/en/plugins/publish": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "8ae2bb906582cce4",
+      "file": "plugins/publish.md"
+    },
+    "https://code.claude.com/docs/en/plugins/overview": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "36825b056a315733",
+      "file": "plugins/overview.md"
+    },
+    "https://code.claude.com/docs/en/plugins/manifest-reference": {
+      "lastmod": "2026-11-23T18:45:41.680Z",
+      "hash": "bcd6278cef41259d",
+      "file": "plugins/manifest-reference.md"
+    },
+    "https://code.claude.com/docs/en/pr-steward": {
+      "lastmod": "2026-11-24T18:18:15.816Z",
+      "hash": "afe7e9b1c76d157c",
+      "file": "pr-steward.md"
+    },
+    "https://code.claude.com/docs/en/plugins/troubleshooting": {
+      "lastmod": "2026-11-25T00:26:16.340Z",
+      "hash": "ab4a7a78fa9ddb2c",
+      "file": "plugins/troubleshooting.md"
+    },
+    "https://code.claude.com/docs/en/pr-steward-security": {
+      "lastmod": "2026-11-23T19:52:09.246Z",
+      "hash": "9c680b74c19f45e1",
+      "file": "pr-steward-security.md"
+    },
+    "https://code.claude.com/docs/en/pr-steward-pull-requests": {
+      "lastmod": "2026-11-24T18:18:15.816Z",
+      "hash": "14a0d600348adef6",
+      "file": "pr-steward-pull-requests.md"
+    },
+    "https://code.claude.com/docs/en/pr-steward-troubleshooting": {
+      "lastmod": "2026-11-25T00:22:28.310Z",
+      "hash": "931083565cd129e3",
+      "file": "pr-steward-troubleshooting.md"
     },
     "https://code.claude.com/docs/en/sandboxing": {
       "lastmod": "2026-11-20T23:28:17.352Z",
       "hash": "df134ef182b9dcd3",
       "file": "sandboxing.md"
     },
-    "https://code.claude.com/docs/en/routines": {
-      "lastmod": "2026-11-20T23:38:47.413Z",
-      "hash": "22558399d66c1783",
-      "file": "routines.md"
+    "https://code.claude.com/docs/en/pr-steward-setup": {
+      "lastmod": "2026-11-25T00:22:28.310Z",
+      "hash": "548674f04287e628",
+      "file": "pr-steward-setup.md"
     },
     "https://code.claude.com/docs/en/security": {
       "lastmod": "2026-11-19T22:41:42.075Z",
       "hash": "a44c9ab734acc714",
       "file": "security.md"
     },
-    "https://code.claude.com/docs/en/scheduled-tasks": {
-      "lastmod": "2026-11-19T23:01:23.166Z",
-      "hash": "3bbc729ac8e338b9",
-      "file": "scheduled-tasks.md"
+    "https://code.claude.com/docs/en/prompt-library": {
+      "lastmod": "2026-11-23T18:49:42.599Z",
+      "hash": "3fc3d4e99f62b2d2",
+      "file": "prompt-library.md"
     },
-    "https://code.claude.com/docs/en/security-guidance": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "a3582c97d2ae6a86",
-      "file": "security-guidance.md"
-    },
-    "https://code.claude.com/docs/en/self-hosted-environments-quickstart": {
-      "lastmod": "2026-11-16T21:01:03.520Z",
-      "hash": "2717fc8f051dd4b6",
-      "file": "self-hosted-environments-quickstart.md"
-    },
-    "https://code.claude.com/docs/en/settings-example": {
-      "lastmod": "2026-11-14T14:46:04.116Z",
-      "hash": "cac911d94631e3a2",
-      "file": "settings-example.md"
-    },
-    "https://code.claude.com/docs/en/self-hosted-environments-testing": {
-      "lastmod": "2026-11-19T22:58:28.681Z",
-      "hash": "b3c6e8a5d7872e27",
-      "file": "self-hosted-environments-testing.md"
-    },
-    "https://code.claude.com/docs/en/sessions": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "4d2bc425d5b7c089",
-      "file": "sessions.md"
-    },
-    "https://code.claude.com/docs/en/self-hosted-environments-configuration": {
-      "lastmod": "2026-11-21T00:08:09.067Z",
-      "hash": "88f0804e18720ffc",
-      "file": "self-hosted-environments-configuration.md"
-    },
-    "https://code.claude.com/docs/en/slack": {
+    "https://code.claude.com/docs/en/self-hosted-environments": {
       "lastmod": "2026-11-12T22:56:55.476Z",
-      "hash": "32bc604d9a6694fd",
-      "file": "slack.md"
+      "hash": "33bed9e7f6541408",
+      "file": "self-hosted-environments.md"
+    },
+    "https://code.claude.com/docs/en/quickstart": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "db50a4785ade1e80",
+      "file": "quickstart.md"
     },
     "https://code.claude.com/docs/en/self-hosted-environments-deploy": {
       "lastmod": "2026-11-19T20:04:08.145Z",
       "hash": "e3fbe3f6840c260e",
       "file": "self-hosted-environments-deploy.md"
     },
+    "https://code.claude.com/docs/en/self-hosted-environments-identity": {
+      "lastmod": "2026-11-12T22:56:55.476Z",
+      "hash": "cdc61ddd74e52d57",
+      "file": "self-hosted-environments-identity.md"
+    },
+    "https://code.claude.com/docs/en/prompt-caching": {
+      "lastmod": "2026-11-25T00:24:27.661Z",
+      "hash": "3fa54a7efe542619",
+      "file": "prompt-caching.md"
+    },
+    "https://code.claude.com/docs/en/remote-control": {
+      "lastmod": "2026-11-28T19:20:39.015Z",
+      "hash": "bc2ade54e691b8ce",
+      "file": "remote-control.md"
+    },
+    "https://code.claude.com/docs/en/self-hosted-environments-testing": {
+      "lastmod": "2026-11-19T22:58:28.681Z",
+      "hash": "b3c6e8a5d7872e27",
+      "file": "self-hosted-environments-testing.md"
+    },
+    "https://code.claude.com/docs/en/routines": {
+      "lastmod": "2026-11-28T23:56:09.966Z",
+      "hash": "46cc3bc81d651d90",
+      "file": "routines.md"
+    },
+    "https://code.claude.com/docs/en/scheduled-tasks": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "6bae4b35cddb74e9",
+      "file": "scheduled-tasks.md"
+    },
+    "https://code.claude.com/docs/en/sandbox-environments": {
+      "lastmod": "2026-11-28T19:16:53.790Z",
+      "hash": "fecc6b73af5b63c2",
+      "file": "sandbox-environments.md"
+    },
+    "https://code.claude.com/docs/en/security-guidance": {
+      "lastmod": "2026-11-28T19:20:39.015Z",
+      "hash": "145176afb4ad4669",
+      "file": "security-guidance.md"
+    },
+    "https://code.claude.com/docs/en/self-hosted-environments-quickstart": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "91f9ade3421b2572",
+      "file": "self-hosted-environments-quickstart.md"
+    },
+    "https://code.claude.com/docs/en/self-hosted-environments-configuration": {
+      "lastmod": "2026-11-29T00:04:26.611Z",
+      "hash": "9dec171cd804c19c",
+      "file": "self-hosted-environments-configuration.md"
+    },
+    "https://code.claude.com/docs/en/sessions": {
+      "lastmod": "2026-11-28T18:22:19.778Z",
+      "hash": "64fd1c19f10556fb",
+      "file": "sessions.md"
+    },
+    "https://code.claude.com/docs/en/settings-example": {
+      "lastmod": "2026-11-25T05:58:25.379Z",
+      "hash": "9b76b3d42abb3cb0",
+      "file": "settings-example.md"
+    },
     "https://code.claude.com/docs/en/server-managed-settings": {
-      "lastmod": "2026-11-21T00:13:40.376Z",
-      "hash": "cdf91dac443f89cd",
+      "lastmod": "2026-11-28T18:59:23.680Z",
+      "hash": "90d7d600e9c3e055",
       "file": "server-managed-settings.md"
     },
+    "https://code.claude.com/docs/en/settings": {
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "7587a3251756cd15",
+      "file": "settings.md"
+    },
     "https://code.claude.com/docs/en/self-hosted-environments-reference": {
-      "lastmod": "2026-11-19T20:04:08.145Z",
-      "hash": "3f98bfb29bfce79f",
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "ace57c91f20fe6be",
       "file": "self-hosted-environments-reference.md"
     },
     "https://code.claude.com/docs/en/setup": {
-      "lastmod": "2026-11-20T23:44:35.675Z",
-      "hash": "5704a52d5c698837",
+      "lastmod": "2026-11-24T17:37:29.704Z",
+      "hash": "78a1f2c0b67c30ea",
       "file": "setup.md"
     },
-    "https://code.claude.com/docs/en/settings": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "417b611cbc5ab2dc",
-      "file": "settings.md"
+    "https://code.claude.com/docs/en/ship-command": {
+      "lastmod": "2026-11-25T00:23:55.955Z",
+      "hash": "58840ee54e1b232f",
+      "file": "ship-command.md"
     },
-    "https://code.claude.com/docs/en/terminal-config": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "0c7e686e204bdc33",
-      "file": "terminal-config.md"
+    "https://code.claude.com/docs/en/share-sessions": {
+      "lastmod": "2026-11-25T02:12:14.387Z",
+      "hash": "0104dc0c3c142ff3",
+      "file": "share-sessions.md"
     },
-    "https://code.claude.com/docs/en/third-party-integrations": {
-      "lastmod": "2026-11-19T22:47:01.831Z",
-      "hash": "a60563eaf4573847",
-      "file": "third-party-integrations.md"
+    "https://code.claude.com/docs/en/slack": {
+      "lastmod": "2026-11-25T00:35:16.561Z",
+      "hash": "588c3948b8791b14",
+      "file": "slack.md"
+    },
+    "https://code.claude.com/docs/en/ship-command-troubleshooting": {
+      "lastmod": "2026-11-25T02:20:52.203Z",
+      "hash": "70fd1de274f45e02",
+      "file": "ship-command-troubleshooting.md"
     },
     "https://code.claude.com/docs/en/skills": {
-      "lastmod": "2026-11-22T18:47:24.790Z",
-      "hash": "0e2505f3bb6b7a8e",
+      "lastmod": "2026-11-29T00:03:17.884Z",
+      "hash": "1397959cc8633f42",
       "file": "skills.md"
     },
     "https://code.claude.com/docs/en/statusline": {
-      "lastmod": "2026-11-22T18:48:14.504Z",
-      "hash": "61cfcedaa4df3765",
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "6269d7c467200912",
       "file": "statusline.md"
     },
     "https://code.claude.com/docs/en/ultrareview": {
@@ -967,60 +1037,70 @@
       "hash": "9f64dcb6aecb2a16",
       "file": "ultrareview.md"
     },
-    "https://code.claude.com/docs/en/tools-reference": {
-      "lastmod": "2026-11-22T18:50:17.841Z",
-      "hash": "a0c252701bfe2c29",
-      "file": "tools-reference.md"
+    "https://code.claude.com/docs/en/third-party-integrations": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "a3b23a32d17b8a8e",
+      "file": "third-party-integrations.md"
     },
     "https://code.claude.com/docs/en/sub-agents": {
-      "lastmod": "2026-11-21T17:00:18.688Z",
-      "hash": "5009da9098bc2488",
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "ea4073e89b1cc4dc",
       "file": "sub-agents.md"
     },
-    "https://code.claude.com/docs/en/settings-reference": {
-      "lastmod": "2026-11-21T00:13:40.376Z",
-      "hash": "467d549045d4f575",
-      "file": "settings-reference.md"
+    "https://code.claude.com/docs/en/terminal-config": {
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "6583cce356861296",
+      "file": "terminal-config.md"
+    },
+    "https://code.claude.com/docs/en/tools-reference": {
+      "lastmod": "2026-11-28T19:22:50.167Z",
+      "hash": "b6f1ad3fb0032cba",
+      "file": "tools-reference.md"
+    },
+    "https://code.claude.com/docs/en/troubleshoot-install": {
+      "lastmod": "2026-11-25T00:35:38.068Z",
+      "hash": "49e94c86f96d7ea5",
+      "file": "troubleshoot-install.md"
     },
     "https://code.claude.com/docs/en/zero-data-retention": {
       "lastmod": "2026-11-14T14:23:40.204Z",
       "hash": "e7f7cd9afd409546",
       "file": "zero-data-retention.md"
     },
-    "https://code.claude.com/docs/en/troubleshoot-install": {
-      "lastmod": "2026-11-20T23:28:17.352Z",
-      "hash": "2524b1226ed36397",
-      "file": "troubleshoot-install.md"
-    },
     "https://code.claude.com/docs/en/troubleshooting": {
-      "lastmod": "2026-11-17T19:06:59.885Z",
-      "hash": "2d4ff8345bc6e72a",
+      "lastmod": "2026-11-23T18:50:23.801Z",
+      "hash": "a05e6e07b45a5af9",
       "file": "troubleshooting.md"
     },
-    "https://code.claude.com/docs/en/voice-dictation": {
-      "lastmod": "2026-11-19T22:45:47.010Z",
-      "hash": "44356543ccc5cc86",
-      "file": "voice-dictation.md"
-    },
     "https://code.claude.com/docs/en/web-quickstart": {
-      "lastmod": "2026-11-19T19:51:20.402Z",
-      "hash": "6af1a45c08b310fb",
+      "lastmod": "2026-11-25T02:18:16.802Z",
+      "hash": "9f663b0fc547e5b5",
       "file": "web-quickstart.md"
     },
-    "https://code.claude.com/docs/en/worktrees": {
-      "lastmod": "2026-11-21T00:17:02.069Z",
-      "hash": "57f116378a7a4df0",
-      "file": "worktrees.md"
+    "https://code.claude.com/docs/en/voice-dictation": {
+      "lastmod": "2026-11-25T06:18:51.402Z",
+      "hash": "87a15cabf4307192",
+      "file": "voice-dictation.md"
     },
     "https://code.claude.com/docs/en/vs-code": {
-      "lastmod": "2026-11-21T17:00:18.688Z",
-      "hash": "8c07ab8780d6e225",
+      "lastmod": "2026-11-28T23:56:09.966Z",
+      "hash": "32a1afc0bb694e4f",
       "file": "vs-code.md"
     },
     "https://code.claude.com/docs/en/workflows": {
-      "lastmod": "2026-11-21T00:16:25.432Z",
-      "hash": "d13690659e13c6fa",
+      "lastmod": "2026-11-25T00:36:12.273Z",
+      "hash": "c9c492efe2a00956",
       "file": "workflows.md"
+    },
+    "https://code.claude.com/docs/en/worktrees": {
+      "lastmod": "2026-11-29T00:00:45.900Z",
+      "hash": "8b40418c6127d3d2",
+      "file": "worktrees.md"
+    },
+    "https://code.claude.com/docs/en/settings-reference": {
+      "lastmod": "2026-11-30T02:40:05.497Z",
+      "hash": "ef5992b8d7599048",
+      "file": "settings-reference.md"
     }
   }
 }

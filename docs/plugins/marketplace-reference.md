@@ -4,7 +4,7 @@
 
 # Marketplace reference
 
-> Complete reference for marketplace.json fields, plugin entries, and the plugin and marketplace source objects, with where each is valid.
+> Reference for marketplace.json fields, plugin entries, and the plugin and marketplace source objects, with where each is valid.
 
 `marketplace.json` is the file that defines a plugin marketplace. It contains the marketplace's name, its owner, and one entry per plugin. Each entry's plugin source says where Claude Code fetches that plugin from.
 
@@ -210,7 +210,7 @@ A bare name is a single directory name with no `/`, such as `"formatter"`. To wr
 
 * It must itself be a relative path inside the marketplace.
 * It has no effect on a source that already starts with `./`.
-* A source that contains a `/`, such as `team-a/formatter`, isn't a bare name and still needs the `./` prefix, even when `metadata.pluginRoot` is set.
+* A source that contains a `/`, such as `team-a/formatter`, isn't a bare name and still needs the `./` prefix.
 
 ### github plugin source
 
@@ -262,7 +262,7 @@ A bare name is a single directory name with no `/`, such as `"formatter"`. To wr
 
 An `npm` source takes these fields:
 
-* `package`: a registry package name such as `@your-org/formatter`, a name with a version appended such as `@your-org/formatter@2.0.0`, or an `https` link to the package's tarball file
+* `package`: a registry package name such as `@<SCOPE>/<NAME>`, a name with a version appended such as `@<SCOPE>/<NAME>@2.0.0`, or an `https` link to the package's tarball file
 * `version`: a version, a semver range, or a dist-tag, used when `package` is a package name with no version appended. Omit it to fetch `latest`
 * `registry`: a registry URL for a package that isn't on the default registry
 
@@ -281,7 +281,7 @@ The `registry` URL must use `https` unless it is the installing user's own defau
   "name": "formatter",
   "source": {
     "source": "npm",
-    "package": "@your-org/formatter",
+    "package": "@<SCOPE>/<NAME>",
     "version": "^2.0.0",
     "registry": "https://npm.example.com"
   }
